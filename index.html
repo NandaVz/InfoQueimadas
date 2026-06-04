@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfoQueimadas - Monitoramento e Prevenção</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>InfoQueimadas</h1>
+        <p>Monitoramento de risco de incêndios e educação ambiental</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Consulte sua Região</h2>
+            <div class="search-box">
+                <input type="text" id="cep-input" placeholder="Digite seu CEP" maxlength="9">
+                <button onclick="buscarDados()">Buscar Risco</button>
+            </div>
+        </section>
+
+        <section id="results-section" class="hidden">
+            <div id="alert-card" class="card">
+                <h3 id="city-name">Cidade</h3>
+                <div id="risk-level" class="risk-indicator">
+                    <!-- O nível de risco (cor) será injetado aqui via JS -->
+                </div>
+                <p id="weather-info">Carregando dados climáticos...</p>
+            </div>
+
+            <div class="educational-card card">
+                <h3>Dica Ambiental</h3>
+                <p id="eco-tip">Evite queimar lixo ou folhas secas no quintal. Ventos fortes podem carregar fagulhas e iniciar grandes incêndios.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
